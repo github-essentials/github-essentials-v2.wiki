@@ -1,1 +1,1 @@
-Welcome to the github-essentials-v2 wiki!
+Welcome to the github-essentials wiki!
